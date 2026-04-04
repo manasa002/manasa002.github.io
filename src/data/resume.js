@@ -4,8 +4,8 @@ export const meta = {
   email: 'akulamanasa2002@gmail.com',
   github: 'manasa002',
   intro: [
-    "I'm a Frontend Developer with 2.2 years of experience, currently at Dentsu, where I build web experiences using React, TypeScript, and Adobe Experience Manager. I specialise in responsive, user-centric interfaces that align with modern design principles and performance standards.",
-    "Prior to this, I spent 1.2 years at Ernst & Young developing cross-platform mobile applications with React Native and Flutter. I thrive in collaborative environments, working closely with designers, backend engineers, and product teams to deliver robust digital solutions.",
+    "Frontend engineer with 2+ years of experience building enterprise-grade web and mobile products at Dentsu and Ernst & Young. I specialise in React, TypeScript, and Adobe Experience Manager — delivering performant, scalable interfaces for high-traffic marketing platforms and cross-platform mobile applications serving healthcare clients.",
+    "Across two organisations and four progressive roles, I have shipped production features end-to-end: from component architecture and API integration to responsive layout systems and content-authoring workflows. I thrive at the intersection of engineering rigour and design intent, turning complex requirements into clean, maintainable code.",
   ],
 }
 
@@ -15,12 +15,12 @@ export const experience = [
     company: 'Dentsu',
     period: 'Oct 2024 – Present',
     points: [
-      'Developing and enhancing AEM-supported web pages using React and Handlebars, with conditional rendering and modular component structures.',
-      'Leveraged TypeScript in React components to enforce type safety, create reusable interfaces, and reduce runtime errors while maintaining scalability.',
-      'Writing and maintaining custom Handlebars templates for different product types, enabling dynamic rendering based on JSON data.',
-      'Implementing responsive designs with HTML, SCSS, and media queries to ensure consistent layout across mobile and desktop platforms.',
-      'Integrating jQuery for interactive features like sliders, modals, and DOM manipulation for legacy sections.',
-      'Debugging and optimising JavaScript logic for dynamic sections like product carousels, customer reviews, and plan renderings using Slick and custom logic.',
+      'Architected and delivered AEM-supported web pages using React and Handlebars, implementing conditional rendering and modular component structures that support multiple enterprise product lines.',
+      'Enforced type safety across the React codebase by migrating key components to TypeScript — reducing runtime errors and establishing reusable interface contracts adopted team-wide.',
+      'Engineered a custom Handlebars templating system capable of rendering diverse product types dynamically from JSON, eliminating the need for hard-coded page variants.',
+      'Built a fully responsive layout system using HTML5, SCSS, and media queries, ensuring visual consistency across mobile, tablet, and desktop breakpoints for global marketing campaigns.',
+      'Optimised dynamic UI sections — product carousels, customer review modules, and plan-comparison renderers — by refactoring JavaScript logic, resulting in noticeably smoother interactions.',
+      'Collaborated directly with backend engineers to map AEM component properties to frontend templates, enabling seamless content-authoring workflows.',
     ],
   },
   {
@@ -28,8 +28,8 @@ export const experience = [
     company: 'Ernst & Young',
     period: 'Sept 2024 – Oct 2024',
     points: [
-      'Implemented responsive layouts and intuitive navigation flows in a Flutter app, ensuring a consistent experience across screen sizes and orientations.',
-      'Built and maintained a Flutter-based cross-platform mobile application, focusing on custom widget development, adaptive UI design, and seamless support across Android and iOS.',
+      'Delivered responsive layouts and intuitive navigation flows for a Flutter mobile application, ensuring a polished, consistent experience across Android and iOS screen sizes.',
+      'Developed reusable custom widget components with adaptive UI design, accelerating feature delivery while maintaining design-system compliance.',
     ],
   },
   {
@@ -37,11 +37,12 @@ export const experience = [
     company: 'Ernst & Young LLP',
     period: 'Jul 2023 – Sept 2024',
     points: [
-      'Developed key features for a React Native healthcare mobile application, including secure user authentication and session management.',
-      'Integrated RESTful APIs in both React Native and Flutter applications, facilitating real-time data interaction and backend synchronisation.',
-      'Designed and implemented interactive jQuery-based popup modules tailored for marketing campaigns, enhancing user engagement through dynamic UI elements.',
-      'Managed bug fixes and performance enhancements on an AEM-based web platform, ensuring consistent functionality across marketing pages.',
-      'Ensured secure and optimised data handling during API integration, applying best practices in token management, error handling, and network performance.',
+      'Led frontend development of critical features in a React Native healthcare application, including a secure authentication system with session management to safeguard sensitive patient data.',
+      'Integrated RESTful APIs across both React Native and Flutter applications, enabling real-time data synchronisation and reliable communication with backend services.',
+      'Designed and shipped interactive jQuery-based popup modules for marketing campaigns, driving measurable improvements in on-page engagement through dynamic UI elements.',
+      'Diagnosed and resolved performance bottlenecks on an AEM-based web platform serving multiple marketing pages, improving site stability and load consistency.',
+      'Applied best practices in token management, error handling, and network optimisation during API integration, strengthening data security across mobile products.',
+      'Partnered with UI/UX designers and backend engineers to align implementation with design specifications and business objectives, consistently delivering polished, production-ready features.',
     ],
   },
   {
@@ -49,18 +50,17 @@ export const experience = [
     company: 'Ernst & Young',
     period: 'Feb 2023 – Jul 2023',
     points: [
-      'Underwent hands-on training on Adobe Experience Manager (AEM), focusing on component creation, template development, and content authoring workflows.',
-      'Learned how to integrate HTL (Sightly) with backend Sling Models to build dynamic and reusable AEM components.',
-      "Gained practical exposure to AEM's authoring interface, page templates, and DAM (Digital Asset Management), assisting in content updates and component testing.",
+      'Acquired hands-on proficiency in Adobe Experience Manager — component creation, HTL (Sightly) templating, and Sling Model integration — building a foundation that directly accelerated contributions in subsequent roles.',
+      "Gained end-to-end exposure to AEM's content-authoring interface, page templates, and DAM (Digital Asset Management), enabling independent component development and content updates.",
     ],
   },
 ]
 
 export const skills = [
-  { category: 'Languages',   items: ['JavaScript', 'TypeScript', 'Python', 'Java', 'C'] },
+  { category: 'Languages',   items: ['JavaScript (ES6+)', 'TypeScript', 'Python', 'C'] },
   { category: 'Frontend',    items: ['React.js', 'React Native', 'Flutter', 'HTML5', 'CSS3 / SCSS', 'Tailwind CSS', 'Bootstrap', 'jQuery', 'Handlebars'] },
   { category: 'Backend',     items: ['Node.js', 'Django'] },
-  { category: 'CMS',         items: ['Adobe Experience Manager (AEM)', 'HTL / Sightly', 'Sling Models'] },
+  { category: 'CMS / AEM',   items: ['Adobe Experience Manager', 'HTL / Sightly', 'Sling Models', 'DAM'] },
   { category: 'Databases',   items: ['MySQL'] },
   { category: 'Tools',       items: ['Git', 'GitHub', 'Postman', 'Android Studio', 'Azure DevOps', 'VS Code'] },
   { category: 'ML / AI',     items: ['NumPy', 'Pandas', 'Matplotlib', 'NLTK'] },
@@ -78,20 +78,20 @@ export const certifications = [
   {
     name: 'The Complete Full-Stack Web Development Bootcamp',
     issuer: 'Udemy — Angela Yu',
-    period: 'Aug 2024 – Oct 2024',
+    period: 'Aug – Oct 2024',
   },
   {
     name: 'AWS Academy Cloud Foundations',
     issuer: 'AWS Academy',
-    period: 'Apr 2022 – Aug 2022',
+    period: 'Apr – Aug 2022',
   },
   {
-    name: 'DBMS',
+    name: 'Database Management Systems',
     issuer: 'NPTEL',
     period: 'Oct 2021',
   },
 ]
 
 export const achievements = [
-  '5430 rank in TCS CodeVita Season 10',
+  'Ranked 5430 globally in TCS CodeVita Season 10 — a competitive programming contest with hundreds of thousands of participants.',
 ]

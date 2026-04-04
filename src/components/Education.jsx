@@ -8,11 +8,9 @@ export default function Education() {
       </h2>
 
       {education.map((edu) => (
-        <div key={edu.degree} className="mb-6">
-          <p className="font-garamond font-medium text-heading">{edu.degree}</p>
-          <p className="font-garamond text-[0.95rem] text-body">{edu.institution}</p>
-          <p className="font-garamond text-[0.875rem] text-muted">{edu.grade}</p>
-        </div>
+        <p key={edu.degree} className="font-garamond text-[0.95rem] text-body mb-6">
+          Graduated with a {edu.grade} in {edu.degree.replace('B.E. ', '')} from {edu.institution}.
+        </p>
       ))}
 
       <h3 className="font-garamond text-[1.1rem] font-medium text-heading mt-8 mb-4">

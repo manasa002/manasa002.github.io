@@ -10,7 +10,7 @@ export default function Header() {
   return (
     <header className="flex flex-wrap items-baseline justify-between mb-16 md:mb-20">
       <a
-        href="#about"
+        href="about"
         className="text-heading font-garamond text-xl font-medium tracking-tight hover:text-accent transition-colors"
       >
         Manasa Akula
