@@ -6,13 +6,9 @@ export default function Hero() {
       {/* Photo + intro row */}
       <div className="flex flex-col-reverse md:flex-row md:items-start gap-8">
         <div className="flex-1">
-          <h1 className="font-garamond text-[2rem] font-medium text-heading mb-1">
+          {/* <h1 className="font-garamond text-[2rem] font-medium text-heading mb-1">
             {meta.name}
-          </h1>
-          <p className="font-garamond italic text-muted text-[1.05rem] mb-6">
-            {meta.title}
-          </p>
-
+          </h1> */}
           {meta.intro.map((para, i) => (
             <p key={i} className="font-garamond text-body mb-4 leading-relaxed">
               {para}

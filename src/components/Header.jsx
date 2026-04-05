@@ -1,3 +1,4 @@
+import { meta } from '../data/resume'
 const NAV = [
   { label: 'About',       href: '#about' },
   { label: 'Experience',  href: '#experience' },
@@ -11,17 +12,20 @@ export default function Header() {
     <header className="flex flex-wrap items-baseline justify-between mb-16 md:mb-20">
       <a
         href="about"
-        className="text-heading font-garamond text-xl font-medium tracking-tight hover:text-accent transition-colors"
+        className="font-garamond text-[2rem] font-medium text-heading mb-1"
       >
         Manasa Akula
       </a>
+       {/* <p className="font-garamond italic text-muted text-[1.05rem] mb-6">
+            {meta.title}
+        </p> */}
 
       <nav className="flex flex-wrap gap-x-6 gap-y-1 mt-1 md:mt-0">
         {NAV.map(({ label, href }) => (
           <a
             key={label}
             href={href}
-            className="font-garamond text-[0.95rem] text-dimmed hover:text-accent transition-colors"
+            className="font-garamond text-[0.95rem] text-accent hover:text-normal transition-colors"
           >
             {label}
           </a>
