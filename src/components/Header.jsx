@@ -9,23 +9,21 @@ const NAV = [
 
 export default function Header() {
   return (
-    <header className="flex flex-wrap items-baseline justify-between mb-16 md:mb-20">
-      <a
-        href="about"
-        className="font-garamond text-[2rem] font-medium text-heading mb-1"
-      >
+    <header className="flex items-baseline justify-between mb-16 md:mb-10">
+      <div className='flex flex-col'>
+        <p className="font-garamond text-[2rem] font-medium text-heading mb-1">
         Manasa Akula
-      </a>
-       {/* <p className="font-garamond italic text-muted text-[1.05rem] mb-6">
+      </p>
+       <p className="font-garamond font-bold italic text-heading text-[1.2rem] mb-4">
             {meta.title}
-        </p> */}
-
+        </p>
+      </div>
       <nav className="flex flex-wrap gap-x-6 gap-y-1 mt-1 md:mt-0">
         {NAV.map(({ label, href }) => (
           <a
             key={label}
             href={href}
-            className="font-garamond text-[0.95rem] text-accent hover:text-normal transition-colors"
+            className="font-garamond text-[1.05rem] text-accent hover:text-normal transition-colors"
           >
             {label}
           </a>

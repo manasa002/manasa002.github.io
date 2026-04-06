@@ -9,7 +9,7 @@ export default function Education() {
 
       {education.map((edu) => (
         <p key={edu.degree} className="font-garamond text-[0.95rem] text-body mb-6">
-          Graduated with a {edu.grade} in {edu.degree.replace('B.E. ', '')} from {edu.institution}.
+          Graduated in {edu.degree.replace('B.E. ', '')} from {edu.institution}.
         </p>
       ))}
 

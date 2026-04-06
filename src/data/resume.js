@@ -4,7 +4,7 @@ export const meta = {
   email: 'akulamanasa2002@gmail.com',
   github: 'manasa002',
   intro: [
-    "Frontend engineer with 2+ years of experience building enterprise-grade web and mobile products at Dentsu and Ernst & Young. I specialise in React, TypeScript, and Adobe Experience Manager — delivering performant, scalable interfaces for high-traffic marketing platforms and cross-platform mobile applications serving healthcare clients.",
+    "Frontend engineer with 2+ years of experience building enterprise-grade web and mobile products at Dentsu and Ernst & Young LLP. I specialise in React, TypeScript, and Adobe Experience Manager — delivering performant, scalable interfaces for high-traffic marketing platforms and cross-platform mobile applications serving healthcare clients.",
     "Across two organisations and four progressive roles, I have shipped production features end-to-end: from component architecture and API integration to responsive layout systems and content-authoring workflows. I thrive at the intersection of engineering rigour and design intent, turning complex requirements into clean, maintainable code.",
   ],
 }
@@ -25,7 +25,7 @@ export const experience = [
   },
   {
     role: 'Associate Consultant',
-    company: 'Ernst & Young',
+    company: 'Ernst & Young LLP',
     period: 'Sept 2024 – Oct 2024',
     points: [
       'Delivered responsive layouts and intuitive navigation flows for a Flutter mobile application, ensuring a polished, consistent experience across Android and iOS screen sizes.',
@@ -34,7 +34,7 @@ export const experience = [
   },
   {
     role: 'Senior Analyst',
-    company: 'Ernst & Young LLP',
+    company: 'Ernst & Young LLP LLP',
     period: 'Jul 2023 – Sept 2024',
     points: [
       'Led frontend development of critical features in a React Native healthcare application, including a secure authentication system with session management to safeguard sensitive patient data.',
@@ -47,7 +47,7 @@ export const experience = [
   },
   {
     role: 'Technical Consultant',
-    company: 'Ernst & Young',
+    company: 'Ernst & Young LLP',
     period: 'Feb 2023 – Jul 2023',
     points: [
       'Acquired hands-on proficiency in Adobe Experience Manager — component creation, HTL (Sightly) templating, and Sling Model integration — building a foundation that directly accelerated contributions in subsequent roles.',
@@ -75,9 +75,14 @@ export const education = [
 ]
 
 export const certifications = [
+   {
+    name:'Claude Code in Action by Anthropic',
+    issuer: 'Anthropic',
+    period: 'Mar 2026',
+  },
   {
     name: 'The Complete Full-Stack Web Development Bootcamp',
-    issuer: 'Udemy — Angela Yu',
+    issuer: 'Udemy (by Angela Yu)',
     period: 'Aug – Oct 2024',
   },
   {
@@ -93,5 +98,5 @@ export const certifications = [
 ]
 
 export const achievements = [
-  'Ranked 5430 globally in TCS CodeVita Season 10 — a competitive programming contest with hundreds of thousands of participants.',
+  'Ranked 5430 globally in TCS CodeVita Season 10 — a competitive programming contest.',
 ]
