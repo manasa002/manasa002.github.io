@@ -21,6 +21,7 @@ export const experience = [
       'Engineered a custom Handlebars templating system capable of rendering diverse product types dynamically from JSON, eliminating the need for hard-coded page variants.',
       'Built a fully responsive layout system using HTML5, SCSS, and media queries, ensuring visual consistency across mobile, tablet, and desktop breakpoints for global marketing campaigns.',
       'Optimised dynamic UI sections — product carousels, customer review modules, and plan-comparison renderers — by refactoring JavaScript logic, resulting in noticeably smoother interactions.',
+      'Implemented GraphQL queries for data fetching and state management, optimizing network usage by retrieving only required fields and improving application performance.',
       'Collaborated directly with backend engineers to map AEM component properties to frontend templates, enabling seamless content-authoring workflows.',
     ],
   },
@@ -31,6 +32,7 @@ export const experience = [
     points: [
       'Delivered responsive layouts and intuitive navigation flows for a Flutter mobile application, ensuring a polished, consistent experience across Android and iOS screen sizes.',
       'Developed reusable custom widget components with adaptive UI design, accelerating feature delivery while maintaining design-system compliance.',
+      'Integrated RESTful APIs across both React Native and Flutter applications, enabling real-time data synchronisation and reliable communication with backend services.'
     ],
   },
   {
@@ -39,7 +41,7 @@ export const experience = [
     period: 'Jul 2023 – Sept 2024',
     points: [
       'Led frontend development of critical features in a React Native healthcare application, including a secure authentication system with session management to safeguard sensitive patient data.',
-      'Integrated RESTful APIs across both React Native and Flutter applications, enabling real-time data synchronisation and reliable communication with backend services.',
+      'Managed application-wide routing in React Native by defining route names and navigation paths, ensuring seamless screen transitions and organized navigation flow.',
       'Designed and shipped interactive jQuery-based popup modules for marketing campaigns, driving measurable improvements in on-page engagement through dynamic UI elements.',
       'Diagnosed and resolved performance bottlenecks on an AEM-based web platform serving multiple marketing pages, improving site stability and load consistency.',
       'Applied best practices in token management, error handling, and network optimisation during API integration, strengthening data security across mobile products.',
