@@ -2,6 +2,7 @@ export const meta = {
   name: 'Manasa Akula',
   title: 'Frontend Developer',
   email: 'akulamanasa2002@gmail.com',
+  linkedin: 'manasa002',
   github: 'manasa002',
   intro: [
     "I'm a Frontend engineer with 2+ years of experience building enterprise-grade web and mobile products at Dentsu and Ernst & Young LLP. I specialise in React, JavaScript, TypeScript, and Adobe Experience Manager — delivering performant, scalable interfaces for high-traffic marketing platforms and consumer-facing ecommerce applications.",
@@ -62,7 +63,7 @@ export const skills = [
   { category: 'Backend',     items: ['Node.js', 'Django'] },
   { category: 'CMS / AEM',   items: ['Adobe Experience Manager', 'HTL / Sightly', 'Sling Models', 'DAM'] },
   { category: 'Databases',   items: ['MySQL'] },
-  { category: 'Tools',       items: ['Git', 'GitHub', 'Postman', 'Android Studio', 'Azure DevOps', 'VS Code'] },
+  { category: 'Tools',       items: ['Git', 'GitHub', 'VS Code','Postman', 'Android Studio', 'Azure DevOps'] },
   { category: 'ML / AI',     items: ['NumPy', 'Pandas', 'Matplotlib', 'NLTK'] },
 ]
 

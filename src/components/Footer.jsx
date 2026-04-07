@@ -19,6 +19,15 @@ export default function Footer() {
         >
           GitHub
         </a>
+        {' · '}
+        <a
+          href={`https://linkedin.com/in/${meta.linkedin}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-dimmed hover:text-accent transition-colors"
+        >
+          LinkedIn
+        </a>
       </p>
       <p className="text-[#bbb]">
         {meta.name} &copy; {new Date().getFullYear()}
