@@ -5,7 +5,7 @@ export const meta = {
   linkedin: 'manasa002',
   github: 'manasa002',
   intro: [
-    "I'm a Frontend engineer with 2+ years of experience building enterprise-grade web and mobile products at Dentsu and Ernst & Young LLP. I specialise in React, JavaScript, TypeScript, and Adobe Experience Manager — delivering performant, scalable interfaces for high-traffic marketing platforms and consumer-facing ecommerce applications.",
+    "I'm a Frontend engineer with 3+ years of experience building enterprise-grade web and mobile products at Dentsu and Ernst & Young LLP. I specialise in React, JavaScript, TypeScript, and Adobe Experience Manager — delivering performant, scalable interfaces for high-traffic marketing platforms and consumer-facing ecommerce applications.",
     "Across two organisations and four progressive roles, I have shipped production features end-to-end: from component architecture and API integration to responsive layout systems and content-authoring workflows. I thrive at the intersection of engineering rigour and design intent, turning complex requirements into clean, maintainable code.",
   ],
 }
